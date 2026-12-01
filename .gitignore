@@ -1,0 +1,7 @@
+data/*
+!data/.gitkeep
+public/uploads/*
+!public/uploads/.gitkeep
+phpapp/vendor/
+.env
+*.log
